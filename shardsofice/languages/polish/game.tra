@@ -1,0 +1,27 @@
+// @0, @1, @7, @11 are in weidu.tra - keep this file as ANSI
+
+@2     = ~Szlam nastrojów~
+@3     = ~Kjobo P³atkowy Fio³ek~
+@4     = ~Heinonny~
+@5     = ~Figurka przywo³ania szlamu~
+@6     = ~Ta dziwnie ukszta³towana figurka o tajemniczo œliskiej powierzchni mo¿e pos³u¿yæ do przywo³ania legendarnego szlamu nastrojów. W przeciwieñstwie do swoich bardziej nikczemnych kuzynów, Szlamy nastrojów s¹ pokojowe. S¹ bardzo poszukiwane ze wzglêdu na ich legendarn¹ jakoœæ jako afrodyzjak. Mówi siê, ¿e samo zetkniêcie siê z jednym z nich wywo³uje intensywn¹ fizyczn¹ przyjemnoœæ.
+
+PARAMETRY:
+
+Specjalne:
+– Przywo³uje jeden szlam nastrojów dziennie. Nie zaleca siê przywo³ywania wiêcej ni¿ jednego, poniewa¿ wiêkszoœæ humanoidów nie jest w stanie poradziæ sobie z przeci¹¿eniem sensorycznym.~
+
+@8     = ~Przywo³anie krowy~
+@9     = ~Przywo³anie krowy 
+(Przywo³ywanie)
+
+Poziom: 5
+Zasiêg: zasiêg wzroku rzucaj¹cego
+Czas dzia³ania: natychmiastowy
+Czas rzucania: 5
+Obszar dzia³ania: 1 Istota
+Rzut obronny: brak
+
+To zaklêcie przywo³uje pojedyncz¹ krowê, która spadnie z nieba i wyl¹duje na wybranym przez rzucaj¹cego celu. Niestety, tego zaklêcia nie mo¿na wykorzystaæ jako œrodka do walki z g³odem, poniewa¿ przywo³ana istota zniknie, gdy tylko dotknie ziemi.~
+
+@10    = ~Drobiazgi Lucy~
